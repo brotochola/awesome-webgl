@@ -266,6 +266,7 @@ Processing Unit (GPU).
 ### 2D
 * [Phaser](https://phaser.io/) - Open source HTML5 2D game framework for Canvas and WebGL, supports mobile web browsers.
 * [PixiJS](https://pixijs.com/) - powerful 2D Javascript renderer based on WebGL.
+* [WeedJS (Web Engine for Enhanced Dynamics)](https://github.com/brotochola/Web-Engine-for-Enhanced-Dynamics) - Multithreaded 2D game engine with WebGL and WebGPU renderers, lights and shadows for 2D sprites, and Box2D 3 physics on WebAssembly.
 
 ### Low-level Rendering
 * [GLBoost](https://github.com/emadurandal/GLBoost) - Rendering library for 3D graphic geeks.
